@@ -1,5 +1,5 @@
 ### Overview
-1. (Execution) Spend some time setting up new users on Ubuntu machines
+1. (Execution) Spend some time setting up new users on Ubuntu machines -> We decided that we will create a new SSH key instead, so that existing execution flows are not disturbed.
 
 2. (Execution) Configure the machine to connect with Github over SSH protocol
 
