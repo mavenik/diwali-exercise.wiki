@@ -18,3 +18,6 @@
 9. Celebrate
 
 10. Go back and celebrate Diwali
+
+### Setup reference
+[Environment Setup](https://github.com/mavenik/example-app/wiki/Environment-Setup)
