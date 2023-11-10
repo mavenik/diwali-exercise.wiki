@@ -21,3 +21,5 @@
 
 ### Setup reference
 [Environment Setup](https://github.com/mavenik/example-app/wiki/Environment-Setup)
+
+[Git setup](https://github.com/mavenik/example-app/wiki/Environment-Setup#git-setup)
